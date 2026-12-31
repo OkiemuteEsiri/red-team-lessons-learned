@@ -1,0 +1,44 @@
+{
+  "as_of": "2027-02-01T00:00:00Z",
+  "observations": [
+    {
+      "id": "OBS-1",
+      "exercise": "EX-01",
+      "control": "Alert triage",
+      "cause": "visibility",
+      "severity": "high",
+      "action": {
+        "owner": "team-blue",
+        "due_at": "2027-01-20T00:00:00Z",
+        "state": "open",
+        "verification_ref": null
+      }
+    },
+    {
+      "id": "OBS-2",
+      "exercise": "EX-02",
+      "control": "Alert triage",
+      "cause": "visibility",
+      "severity": "medium",
+      "action": {
+        "owner": "team-blue",
+        "due_at": "2027-01-28T00:00:00Z",
+        "state": "claimed_closed",
+        "verification_ref": null
+      }
+    },
+    {
+      "id": "OBS-3",
+      "exercise": "EX-02",
+      "control": "Handover review",
+      "cause": "process",
+      "severity": "low",
+      "action": {
+        "owner": "team-ops",
+        "due_at": "2027-02-05T00:00:00Z",
+        "state": "claimed_closed",
+        "verification_ref": "RETEST-3"
+      }
+    }
+  ]
+}
