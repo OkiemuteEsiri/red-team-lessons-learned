@@ -1,0 +1,36 @@
+{
+  "backlog": [
+    {
+      "cause": "visibility",
+      "control": "Alert triage",
+      "exercise_count": 2,
+      "open_actions": [
+        {
+          "observation_id": "OBS-1",
+          "overdue": true,
+          "owner": "team-blue"
+        },
+        {
+          "observation_id": "OBS-2",
+          "overdue": true,
+          "owner": "team-blue"
+        }
+      ],
+      "overdue": 2,
+      "priority": 40,
+      "recurring": true
+    },
+    {
+      "cause": "process",
+      "control": "Handover review",
+      "exercise_count": 1,
+      "open_actions": [],
+      "overdue": 0,
+      "priority": 10,
+      "recurring": false
+    }
+  ],
+  "mode": "synthetic-offline",
+  "observations": 3,
+  "recurring_groups": 1
+}
